@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kewal Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+  <h2>Kewal</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hi, I'm <span>Kewal</span></h1>
+  <h2 class="typing"></h2>
+  <p>I build intelligent systems & modern web experiences</p>
+</section>
+
+<section id="projects" class="projects">
+  <h2>My Work</h2>
+
+  <div class="card" onclick="openProject('https://github.com/kewal0704/Chat-app-')">
+    <h3>💬 Chat App</h3>
+    <p>Real-time chat app using Node.js & Socket.io</p>
+    <div class="tags">
+      <span>Node.js</span>
+      <span>Socket.io</span>
+      <span>Express</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="openProject('project1.html')">
+    <h3>🤖 AI Chatbot</h3>
+    <p>Click to view project</p>
+  </div>
+
+  <div class="card" onclick="openProject('https://github.com/kewal0704/simon-says-game')">
+    <h3>🎮 Simon Says Game</h3>
+    <p>Memory-based game built using JavaScript</p>
+    <div class="tags">
+      <span>JavaScript</span>
+      <span>Game Logic</span>
+      <span>UI Design</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="openResume()">
+    <h3>📄 My Resume</h3>
+    <p>Click to open</p>
+  </div>
+
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+
+  <p>📧 Email: 
+    <a href="mailto:kewaly53926@gmail.com">kewaly53926@gmail.com</a>
+  </p>
+
+  <p>📱 Phone: 
+    <a href="tel:8307984637">8307984637</a>
+  </p>
+
+  <p>💼 LinkedIn: 
+    <a href="https://www.linkedin.com/in/kewal-yadav-95b4b535a" target="_blank">
+      View Profile
+    </a>
+  </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
