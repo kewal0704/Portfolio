@@ -10,6 +10,10 @@
 </head>
 <body>
 
+<div class="progress-bar"></div>
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
 <div id="particles-js"></div>
 
 <header>
@@ -22,40 +26,50 @@
 </header>
 
 <section class="hero">
-  <h1>Hi, I'm <span>Kewal</span></h1>
-  <h2 class="typing"></h2>
-  <p>I build intelligent systems & modern web experiences</p>
+  <h1 class="wipe">Hi, I'm <span>Kewal</span></h1>
+  <h2 class="typing reveal"></h2>
+  <p class="reveal">I build intelligent systems & modern web experiences</p>
 </section>
 
 <section id="projects" class="projects">
   <h2>My Work</h2>
 
-  <div class="card" onclick="openProject('https://github.com/kewal0704/Chat-app-')">
-    <h3>💬 Chat App</h3>
-    <p>Real-time chat app using Node.js & Socket.io</p>
+  <div class="card reveal" onclick="openProject('https://github.com/kewal0704/Chat-app-')">
+    <h3>💬 Chat Application</h3>
+    <p>Real-time multi-user chat app with room-based messaging</p>
     <div class="tags">
       <span>Node.js</span>
-      <span>Socket.io</span>
-      <span>Express</span>
+      <span>WebSockets</span>
+      <span>Express.js</span>
+      <span>MongoDB</span>
     </div>
   </div>
 
-  <div class="card" onclick="openProject('project1.html')">
-    <h3>🤖 AI Chatbot</h3>
-    <p>Click to view project</p>
-  </div>
-
-  <div class="card" onclick="openProject('https://github.com/kewal0704/simon-says-game')">
-    <h3>🎮 Simon Says Game</h3>
-    <p>Memory-based game built using JavaScript</p>
+  <div class="card reveal" onclick="openProject('#')">
+    <h3>🚚 Delivery Route Finder</h3>
+    <p>React UI for drivers to view routes, update status & auto-compute optimal delivery sequences using A*</p>
     <div class="tags">
-      <span>JavaScript</span>
-      <span>Game Logic</span>
-      <span>UI Design</span>
+      <span>React.js</span>
+      <span>Node.js</span>
+      <span>Express.js</span>
+      <span>MongoDB</span>
+      <span>A* Algorithm</span>
     </div>
   </div>
 
-  <div class="card" onclick="openResume()">
+  <div class="card reveal" onclick="openProject('#')">
+    <h3>❤️ Health Monitoring Dashboard</h3>
+    <p>Full-stack dashboard tracking vitals (heart rate, BP, BMI) in real time with live charts</p>
+    <div class="tags">
+      <span>React.js</span>
+      <span>Node.js</span>
+      <span>Express.js</span>
+      <span>MongoDB</span>
+      <span>Chart.js</span>
+    </div>
+  </div>
+
+  <div class="card reveal" onclick="openResume()">
     <h3>📄 My Resume</h3>
     <p>Click to open</p>
   </div>
