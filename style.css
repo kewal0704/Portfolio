@@ -177,6 +177,52 @@ nav a:hover::after {
   margin: 10px 0;
 }
 
+/* About */
+.about {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+.about-text {
+  max-width: 650px;
+  margin: 0 auto 60px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.skill-category {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 22px 25px;
+  width: 220px;
+  text-align: left;
+  transition: transform 0.4s, border-color 0.4s;
+}
+
+.skill-category:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 215, 0, 0.35);
+}
+
+.skill-category h4 {
+  color: gold;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
 /* Projects */
 .projects {
   padding: 100px;
